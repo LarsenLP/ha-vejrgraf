@@ -1,0 +1,49 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Vejrgraf",
+        "description": "Weather forecast as a chart, based on open data from DMI. Search for a Danish town to show the forecast for. Leave the field empty to use Home Assistant's home location ({home}).",
+        "data": {
+          "town": "Town"
+        },
+        "data_description": {
+          "town": "For example Aarhus. Only places in Denmark are searched."
+        }
+      },
+      "pick": {
+        "title": "Choose the place",
+        "description": "{count} matches found.",
+        "data": {
+          "place": "Place"
+        }
+      }
+    },
+    "error": {
+      "no_matches": "No Danish place with that name was found. Check the spelling.",
+      "cannot_connect": "Could not reach the place search (Open-Meteo geocoding). Try again later."
+    },
+    "abort": {
+      "already_configured": "This place is already set up."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Vejrgraf",
+        "data": {
+          "hours": "Hours shown",
+          "width": "Width",
+          "height": "Height",
+          "scale": "Scale"
+        },
+        "data_description": {
+          "hours": "Period shown, 12 to 60 hours.",
+          "width": "Layout width in pixels. The plot fills the width; narrow images label every 4 or 6 hours.",
+          "height": "Layout height in pixels (at least 300). The temperature and wind charts share the free height 60/40.",
+          "scale": "Resolution multiplier: the PNG is width × scale by height × scale pixels. 2 is sharp on phones and tablets."
+        }
+      }
+    }
+  }
+}

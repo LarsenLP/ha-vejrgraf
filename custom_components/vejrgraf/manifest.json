@@ -1,0 +1,15 @@
+{
+  "domain": "vejrgraf",
+  "name": "Vejrgraf",
+  "codeowners": [
+    "@LarsenLP"
+  ],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/LarsenLP/ha-vejrgraf",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/LarsenLP/ha-vejrgraf/issues",
+  "requirements": [],
+  "version": "0.3.0"
+}

@@ -1,0 +1,49 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Vejrgraf",
+        "description": "Vejrudsigt som graf, baseret på åbne data fra DMI. Søg efter den danske by, som prognosen skal vise. Lad feltet stå tomt for at bruge Home Assistants hjemmeposition ({home}).",
+        "data": {
+          "town": "By"
+        },
+        "data_description": {
+          "town": "For eksempel Aarhus. Der søges kun blandt steder i Danmark."
+        }
+      },
+      "pick": {
+        "title": "Vælg stedet",
+        "description": "{count} resultater fundet.",
+        "data": {
+          "place": "Sted"
+        }
+      }
+    },
+    "error": {
+      "no_matches": "Der blev ikke fundet et dansk sted med det navn. Tjek stavningen.",
+      "cannot_connect": "Stedsøgningen (Open-Meteo) kunne ikke nås. Prøv igen senere."
+    },
+    "abort": {
+      "already_configured": "Dette sted er allerede sat op."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Vejrgraf",
+        "data": {
+          "hours": "Timer vist",
+          "width": "Bredde",
+          "height": "Højde",
+          "scale": "Skalering"
+        },
+        "data_description": {
+          "hours": "Periode, 12 til 60 timer.",
+          "width": "Layoutbredde i pixels. Grafen fylder bredden; smalle billeder viser hver 4. eller 6. time.",
+          "height": "Layouthøjde i pixels (mindst 300). Temperatur- og vindgraferne deler den frie højde 60/40.",
+          "scale": "Opløsningsfaktor: PNG-filen er bredde × skalering gange højde × skalering pixels. 2 er skarpt på telefoner og tablets."
+        }
+      }
+    }
+  }
+}
